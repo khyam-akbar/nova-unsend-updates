@@ -4,5 +4,13 @@
  "notes": "Check for updates + Update now in Settings: small updates in seconds, big ones install by themselves.",
  "shell": 1,
  "size": 30380587,
- "sha256": "4a4aecf981e0c882ca6d3e735d7528d36f0f23c70fa5aad010df740a780e70c8"
+ "sha256": "4a4aecf981e0c882ca6d3e735d7528d36f0f23c70fa5aad010df740a780e70c8",
+ "patch": {
+  "version": "1.4.8",
+  "shell": 1,
+  "notes": "Stories: new tabs 'Not seen' and 'Seen'. Stories you already watched can be downloaded too.",
+  "size": 91284,
+  "sha256": "ef4581826e19fc4f506d266d8b3e201e408258293653a8bc967b2b921f3ce12b",
+  "url": "https://raw.githubusercontent.com/khyam-akbar/nova-unsend-updates/main/nova-patch-1.4.8.zip"
+ }
 }
