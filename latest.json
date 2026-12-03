@@ -1,0 +1,8 @@
+{
+ "version": "1.4.7",
+ "url": "https://raw.githubusercontent.com/khyam-akbar/nova-unsend-updates/main/NovaUnsend-Setup-1.4.7.exe",
+ "notes": "Check for updates + Update now in Settings: small updates in seconds, big ones install by themselves.",
+ "shell": 1,
+ "size": 30380587,
+ "sha256": "4a4aecf981e0c882ca6d3e735d7528d36f0f23c70fa5aad010df740a780e70c8"
+}

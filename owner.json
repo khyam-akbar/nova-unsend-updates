@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "kdf": {
+  "n": 131072,
+  "r": 8,
+  "p": 1
+ },
+ "salt": "6ba784b9728d676e516cc245429d6be6",
+ "rev": 3,
+ "changed": "2026-12-03T11:16:58Z",
+ "seed": {
+  "iv": "bc4216663bb10f2d5b443ad9",
+  "ct": "1c56fce61ef169eae47a1dff89c8cd5ba64a680cb636af819e6766e36876587b",
+  "tag": "52ebf5d51e0f0c304e3089599e8c2b58"
+ },
+ "tok": {
+  "iv": "faa917e18895de0139765055",
+  "ct": "bcd06e69675d0725fa2564c054528416f8f44e6daaf8ea7df3f2b8d3b650a3853f89944091cbc0c53fd154eb864cab65c1e99275d3078cbedc18b56bf4e7e6537ebb91f0eb08b1d36c250b17b433ffa5edb8b01e00b5e8cc4817c08260",
+  "tag": "055be69c6e2edd7195f1742153c92963"
+ },
+ "book": {
+  "iv": "9b9d3c64849f1fdc73a9549b",
+  "ct": "9d7e",
+  "tag": "e5bce761a2510c4049bf4961118eacb3"
+ }
+}
