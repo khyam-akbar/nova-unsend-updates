@@ -6,11 +6,11 @@
  "size": 30380587,
  "sha256": "4a4aecf981e0c882ca6d3e735d7528d36f0f23c70fa5aad010df740a780e70c8",
  "patch": {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "shell": 1,
-  "notes": "Emoji game: Nova now finds BlueStacks by itself and can open the chat you click, to play Instagram's own game on your PC.",
-  "size": 123652,
-  "sha256": "6ea4c0681364677db89d4f0f1ad84065020b00ab4246db2cfcc3b00f954cf8b9",
-  "url": "https://raw.githubusercontent.com/khyam-akbar/nova-unsend-updates/main/nova-patch-1.6.1.zip"
+  "notes": "Emoji game: Start now opens the game by itself, and Nova only plays when the game is really on the screen.",
+  "size": 124501,
+  "sha256": "ebe1fe2bd3e420d2f128c0ad953435251c128c1dfc812aa09c11461468f38a49",
+  "url": "https://raw.githubusercontent.com/khyam-akbar/nova-unsend-updates/main/nova-patch-1.6.2.zip"
  }
 }
