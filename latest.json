@@ -6,11 +6,11 @@
  "size": 30380587,
  "sha256": "4a4aecf981e0c882ca6d3e735d7528d36f0f23c70fa5aad010df740a780e70c8",
  "patch": {
-  "version": "1.5.1",
+  "version": "1.6.0",
   "shell": 1,
-  "notes": "Emoji game: all your chats are listed now. Click any chat to play its game.",
-  "size": 116738,
-  "sha256": "a32b7b408658142fe1b7feed946fb79432f5136cbcb377a38e7b3dd75df645fb",
-  "url": "https://raw.githubusercontent.com/khyam-akbar/nova-unsend-updates/main/nova-patch-1.5.1.zip"
+  "notes": "Emoji game now works right inside Nova, no phone needed: click a chat, choose a score, Auto-play or play it yourself, then send the screenshot.",
+  "size": 121477,
+  "sha256": "d8cec5f657333733bcd3513f2a68086a6bd083a00368c558d5139a205b839e67",
+  "url": "https://raw.githubusercontent.com/khyam-akbar/nova-unsend-updates/main/nova-patch-1.6.0.zip"
  }
 }
