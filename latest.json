@@ -6,11 +6,11 @@
  "size": 30380587,
  "sha256": "4a4aecf981e0c882ca6d3e735d7528d36f0f23c70fa5aad010df740a780e70c8",
  "patch": {
-  "version": "1.6.5",
+  "version": "1.6.6",
   "shell": 1,
-  "notes": "Emoji game: much higher scores. Nova now knows exactly where the emoji lands, and plays again by itself when a game ends too early.",
-  "size": 128034,
-  "sha256": "61021d2dbc9f580139d8308c91b29f36d7f9179f2d122a3c778b3958905df4bb",
-  "url": "https://raw.githubusercontent.com/khyam-akbar/nova-unsend-updates/main/nova-patch-1.6.5.zip"
+  "notes": "Emoji game: for high scores (85 and more) Nova skips games that start too fast and keeps starting new ones, up to 45 minutes, until your score is reached. F8 stops.",
+  "size": 128748,
+  "sha256": "c611c8e5a3b89a342491fdaa4236f50ff2aa7efaea804ed27414d7d00bc85665",
+  "url": "https://raw.githubusercontent.com/khyam-akbar/nova-unsend-updates/main/nova-patch-1.6.6.zip"
  }
 }
